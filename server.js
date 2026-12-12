@@ -63,4 +63,4 @@ createServer(async (req, res) => {
   } catch {
     send('Check the request and appointments.json.', 500)
   }
-}).listen(3000, '127.0.0.1', () => console.log('http://127.0.0.1:3000'))
+}).listen(process.env.PORT || 3000, '0.0.0.0')
